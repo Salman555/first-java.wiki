@@ -8,9 +8,9 @@ An object can be a variable, a data structure, or a function. In class-based obj
 
 ###  Difference between local variable and class variable?
 
-### local variable: A local variable in Java is a variable that’s declared within the body of a method. Then you can use the variable only within that method. Other methods in the class aren’t even aware that the variable exists
+ ****local variable: A local variable in Java is a variable that’s declared within the body of a method. Then you can use the variable only within that method. Other methods in the class aren’t even aware that the variable exists
 
-### class variable:The class variables must have the keyword static as the modifier and are declared inside a class body but outside of any method bodies. Only one copy of class variables are created from the point the class is loaded into the JVM until the the class is unloaded, regardless of the number of object instances that are created from that class. If one object instance of that class changes the value of a class variable then all the other instances see the same changed value.
+**** class variable:The class variables must have the keyword static as the modifier and are declared inside a class body but outside of any method bodies. Only one copy of class variables are created from the point the class is loaded into the JVM until the the class is unloaded, regardless of the number of object instances that are created from that class. If one object instance of that class changes the value of a class variable then all the other instances see the same changed value.
 
 ###  What is Constructor?
 
