@@ -1,6 +1,7 @@
 ### What is class in JAVA??
- A class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods).
-
+ Java class is nothing but a template for object we are going to create or its blue print by using we create an object .
+In simple word we can sat that it is a specification or a pattern which we defined and every object we define will follow      that pattern.
+   
 ###  What is an object?
 
 An object can be a variable, a data structure, or a function. In class-based object-oriented programming paradigm, "object" refers to a particular instance of a class where the object can be a combination of variables, functions, and data structures.
