@@ -1,5 +1,5 @@
  
-**** what is class in java? ****
+###  what is class in java? ****
 class is template for creating different objects which defines its properties and behavior.java class object exist the properties and behavior define by its class.a class can contain fields and method to describe the behavior of an object.
 
 Methods are nothing but members of a class that provide a service for an object or perform some business logic. Java fields and member functions names are case sensitive. Current states of a class’s corresponding object are stored in the object’s instance variables. Methods define the operations that can be performed in java programming.
