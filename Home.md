@@ -1,11 +1,11 @@
+### What is class in JAVA??
+            A class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods).
 
-In object-oriented programming, a class is an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods).
-
-Q#2: What is an object?
+###  What is an object?
 
 An object can be a variable, a data structure, or a function. In class-based object-oriented programming paradigm, "object" refers to a particular instance of a class where the object can be a combination of variables, functions, and data structures.
 
-Q#3: Difference between local and class variable?
+###  Difference between local and class variable?
 
 *local:* A local variable in Java is a variable that’s declared within the body of a method. Then you can use the variable only within that method. Other methods in the class aren’t even aware that the variable exists
 
@@ -15,11 +15,11 @@ Q#4: What is Constructor?
 
 Constructor in java is a special type of method that is used to initialize the object. Java constructor is invoked at the time of object creation. It constructs the values i.e. provides data for the object that is why it is known as constructor. Rules for creating java constructor There are basically two rules defined for the constructor. Constructor name must be same as its class name Constructor must have no explicit return type
 
-Q#5: What is getter and setter?
+###  What is getter and setter?
 
 : Variables are kept private to hide data and its implementation. For this, to access variables we use getter and setter (idioms) getter is used to get value and return any value. Setter is used to set the value of that variable that is taken by getter for every variable that is done private.
 
-Q#6: What are the modifiers in Java?
+###  What are the modifiers in Java?
 
 Modifiers are keywords that you add to those definitions to change their meanings. The Java language has a wide variety of modifiers, including the following: 1)Java Access control Modifiers. 2)Non Access Modifiers.
 
